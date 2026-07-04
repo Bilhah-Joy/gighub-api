@@ -28,3 +28,19 @@ Visit `http://127.0.0.1:8000/docs` for the interactive Swagger documentation.
 
 docker build -t gighub-api .
 docker run -d -p 8000:8000 --name gighub-container gighub-api:latest
+
+#swagger UI Screenshots
+
+![Swagger UI Overview](screenshot-swagger-overview.png)
+
+![GEt gigs](screenshot-get-gigs.png)
+
+![GET gig by id](screenshot-get-gig-by-id.png)
+
+![Search](screenshot-search.png)
+
+![POST](screenshot-post.png)
+
+![PUT](screenshot-put.png)
+
+![DELETE](screenshot-delete.png)

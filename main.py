@@ -49,7 +49,7 @@ def get_gigs(category: Optional[str] = None, min_budget: Optional[float] = None,
     if max_budget is not None:
         results = [gig for gig in results if gig["budget"] <= max_budget]
 
-        return results 
+    return results 
 
  
 @app.get("/gigs/search")
